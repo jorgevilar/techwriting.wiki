@@ -35,4 +35,5 @@ Say what? | Who did what?
 ***
 
 
+![xr-ukraine-logo](https://github.com/jorgevilar/techwriting/assets/16477934/aba8f313-7347-4965-a862-53c5b2eb1677)
 
