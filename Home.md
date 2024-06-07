@@ -41,4 +41,4 @@ Say what? | Who did what?
 
 <br>
 
-[mail me](mat:jorge@jorgevilar.com)
+[mail me](mailto:jorge@jorgevilar.com)
