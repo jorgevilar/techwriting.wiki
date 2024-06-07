@@ -31,5 +31,6 @@ Say what? | Who did what?
 
 <br>
 
+![noun-bob-marley-89880](https://github.com/jorgevilar/techwriting/assets/16477934/76eb1e18-55a1-4f72-a757-2fef527df2bf)
 
 
